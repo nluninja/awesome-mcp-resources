@@ -382,6 +382,7 @@ MCP clients connect to MCP servers and enable LLMs to use the exposed tools and 
   - Code-aware context
   - Best for: Developers, coding workflows
   - [MCP Configuration](https://docs.continue.dev/features/mcp)
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### CLI Tools
 
